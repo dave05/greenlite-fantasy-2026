@@ -14,64 +14,64 @@
   "features": [
    {
     "label": "The paper trail",
-    "title": "Anatomy of a blockade",
+    "title": "The cartel's ledger",
     "style": "timeline",
     "items": [
      {
       "tag": "Wed 12:25pm",
-      "head": "A preview of Sam's judgment.",
-      "text": "Sdobens4 adds Jonathan Taylor, then cuts him at 12:41 for T.J. Hockenson. maruniak signs Taylor two days later and gets 32.9. Sam to the chat: \"I will have nightmares about dropping JT.\""
+      "head": "Sam adds Jonathan Taylor.",
+      "text": "12:41pm: Sam has seen enough. Taylor scores 32.9 for maruniak, and Sam, by his own sworn testimony, has nightmares."
      },
      {
       "tag": "Sun 4:06pm",
-      "head": "The first claim.",
-      "text": "D.J. Moore out, Chig Okonkwo in."
+      "head": "D.J. Moore out, Chig Okonkwo in.",
+      "text": "The tight end aisle is now being shoplifted in broad daylight."
      },
      {
       "tag": "4:09pm",
-      "head": "The kill shot.",
-      "text": "Okonkwo out, Michael Mayer in. Bowers' understudy now works for the one team that already starts Hockenson."
+      "head": "Okonkwo returned, unworn.",
+      "text": "Michael Mayer in. Sam now owns Brock Bowers' understudy, a position he needed the way a fish needs a parking spot."
      },
      {
       "tag": "4:12pm",
-      "head": "Mahomes for Darren Waller.",
-      "text": "A three-time Super Bowl MVP released for a Panthers tight end who would catch one ball on Monday."
+      "head": "Mahomes released for Darren Waller.",
+      "text": "Somewhere in Kansas City a man felt a chill and couldn't explain why."
      },
      {
       "tag": "4:16pm",
-      "head": "Henry for Okonkwo, again.",
-      "text": "Derrick Henry, won for $2 four days earlier, is cut to re-sign the tight end Sam dumped seven minutes before."
+      "head": "Henry out, Okonkwo back.",
+      "text": "Derrick Henry cost $2 on Wednesday and was cut to re-buy the tight end Sam returned seven minutes earlier. Sam treats the waiver wire like a store with a very generous return policy."
      },
      {
       "tag": "4:27pm",
-      "head": "Five tight ends.",
-      "text": "Okonkwo is released two minutes after his own kickoff, once he is useless to everyone, and Cade Otton replaces him. Roster count: Hockenson, LaPorta, Mayer, Waller, Otton."
+      "head": "Okonkwo returned again,",
+      "text": "two minutes after his own kickoff, once he was useless to everyone. Cade Otton arrives. Five tight ends: that's not a position group, that's a boy band."
      },
      {
       "tag": "The chat",
-      "head": "Reviews come in.",
-      "text": "PumpUpTheJam32, chopped a week ago: \"Straight up cheating you gotta fix that ability next year commish.\" The commissioner, ruling from the bench: \"This is a fair and sound hustle.\" Then, to Pump: \"Leave the chat.\""
+      "head": "Pump files a complaint from the afterlife.",
+      "text": "The commish dismisses it and bans the plaintiff from the courtroom."
      },
      {
       "tag": "Sun 7:45pm",
-      "head": "Rations.",
-      "text": "kaelanzm cuts David Montgomery for Tommy Tremble, a Panthers tight end. It is what was left."
+      "head": "kaelanzm finally goes shopping.",
+      "text": "Gives up David Montgomery for Tommy Tremble, the last can in the bargain bin, dented."
      },
      {
       "tag": "Mon night",
-      "head": "Verdict.",
-      "text": "Tremble: one catch, five yards. kaelanzm, to the chat: \"Pain.\" Sdobens4 116.92, kaelanzm 116.74."
+      "head": "Tremble: one catch, five yards.",
+      "text": "kaelanzm's complete post-game statement: \"Pain.\" Historians agree."
      },
      {
       "tag": "Tue 9:11am",
-      "head": "Cleanup.",
-      "text": "Mayer, Otton and Waller released together. The GIF goes up. The tight end market reopens, with one fewer customer."
+      "head": "Three tight ends freed in one minute,",
+      "text": "like doves released at a funeral the releaser personally arranged."
      }
     ]
    },
    {
     "label": "The Final Four",
-    "title": "Report cards",
+    "title": "Report cards (plus one ghost)",
     "style": "cards",
     "items": [
      {
@@ -93,29 +93,34 @@
       "tag": "dawit21 - 135.54, third",
       "head": "Grade: Judge, jury, third place",
       "text": "The commissioner approved the cartel, ejected the only critic, and left Zay Flowers (22.0) and Chris Rodriguez Jr. (21.8) out of his own lineup. $28 of FAAB left, the least of the four. He runs the league; the league does not run up his score."
+     },
+     {
+      "tag": "PumpUpTheJam32 - chopped Week 11, still posting",
+      "head": "Grade: Perfect attendance",
+      "text": "No team, no FAAB, no vote, and still the most active manager in the league: unsolicited lineup advice for kaelanzm, a formal cheating complaint, and a live \"What a sweat\" during Monday night. maruniak praised \"Peter's\" commitment over people still alive in the Final Five. The commish ordered him out of the chat. The Guillotine took his roster. Nobody has figured out how to take his phone."
      }
     ]
    }
   ],
   "kickoff": {
-   "nudge": "Week 13 opens Thursday at 8:15pm ET, Chiefs at Rams. maruniak's Travis Kelce is the only Thursday tight end on a surviving roster, and he is not on waivers, Sam. Set every lineup before kickoff and confirm your tight end is actually suiting up.",
-   "miss": "The commish started Matthew Golden (4.9) with Zay Flowers and Chris Rodriguez Jr. on his bench at 22.0 and 21.8. Third place hides it. Fourth place would not."
+   "nudge": "Week 13 kicks off Thursday, 8:15pm ET, Chiefs at Rams. Reminder to the Final Four: Sleeper sets no limit on how many tight ends one man can own. Set your lineups early, then check Sam hasn't set them for you.",
+   "miss": "The commish started Matthew Golden (4.9) and benched 43.8 between Zay Flowers and Chris Rodriguez Jr. He says he owns this league. He does not appear to own a lineup."
   },
-  "benchGem": "maruniak flexed Garrett Wilson (11.4) over D'Andre Swift (29.2). Last Sunday the reserves were Kelce, Evans and Parker Washington. maruniak's bench has a better résumé than most of this league's starters.",
+  "benchGem": "maruniak sat D'Andre Swift (29.2) to start Garrett Wilson (11.4). His bench is the best team he's never played.",
   "roast": {
-   "flop": "maruniak paid $33 for Josh Allen, started him, and got 5.54 while C.J. Stroud put up 24.54 from the bench. Thirty-three dollars to demote the better quarterback he already owned.",
-   "fresh": "Three dollars. That was the gap between kylereckert's $25 for McCaffrey and Sdobens4's unpaid $22. Cornering a position costs nothing in Sleeper. Winning an auction still requires money.",
-   "top": "kylereckert won by 23.28 with Blake Corum (28.5) and Caleb Williams (25.3) sitting out. His lineup mistakes would have made the top three on their own.",
-   "bottom": "kaelanzm's tight end chart on Sunday: Bowers inactive, Tyler Warren (6 catches, 63 yards, 12.3) benched through the 1pm games, Tremble (1.5) started. He needed 0.19. Warren was worth 10.8 more. The cartel closed the store, but kaelanzm had a tight end in his own pantry.",
-   "spread": "First to last: 74.38. Fourth to fifth: 0.18, under two receiving yards. Tremble's only catch went five.",
-   "escape": "When the chop card first posted, Sam led kaelanzm 116.81 to 116.74. \"Stat correction scares me,\" Sam wrote. The correction landed and pushed him to 116.92. Even the scorekeepers voted with the cartel.",
-   "chopped": "kaelanzm spent $993 of his $1,000 this season and went out with a $0 free-agent tight end in the lineup. The whole budget went into the house; the last brick was free and it did not hold.",
-   "bigWallet": "The commish has spent $972 of $1,000 and holds $28, the smallest stack among the four. He can't afford to run a cartel. He can only license one.",
-   "tightWallet": "kylereckert is the thriftiest survivor at $896 spent, $104 left, and is now holding two of the dead man's starters. Frugal people don't buy new. They wait for someone to get chopped."
+   "flop": "maruniak paid $33 to demote C.J. Stroud. Josh Allen scored 5.54. Stroud scored 24.54 from the bench, in protest.",
+   "fresh": "Sam bid $22 on McCaffrey and lost to Kyle's $25, the first time all week Sam couldn't get a player just by wanting him more than someone else needed him.",
+   "top": "kylereckert scored 191.12 and left 53.8 in reserve. While Sam ran a cartel and the commish held hearings, Kyle just played football. Bold strategy. Might catch on.",
+   "bottom": "kaelanzm had Tyler Warren, a healthy tight end who played and scored 12.3, on his own bench the entire time. He went out for milk with a full fridge and came back with Tremble.",
+   "spread": "Fourth to fifth: 0.18 points, roughly an eighth of a Tommy Tremble. Seasons have ended on fumbles and missed kicks. This one ended on a rounding error.",
+   "escape": "\"Stat correction scares me,\" Sam typed. The correction came and added 0.11 to his lead. Even the Sleeper stat crew is on the payroll.",
+   "chopped": "kaelanzm spent $993 this season and was killed by a $0 free agent named Tommy. The expensive guys weren't even in the room.",
+   "bigWallet": "The commish is down to $28. When you can't afford players, you sell rulings. Going rate this week: one fair and sound hustle.",
+   "tightWallet": "kylereckert, the cheapest survivor, finally opened his wallet: $40 on two of the dead man's starters. Kyle doesn't chase free agents. He waits for the will to be read."
   },
   "value": {
    "stealLine": "Best player on the roster, and the roster still lost.",
-   "stealJab": "kaelanzm found the best free player of the week and no free tight end. Sdobens4 made sure of the second part.",
+   "stealJab": "kaelanzm got a $0 receiver who scored 26.7 and a $0 tight end who scored 1.5. Same price, very different products.",
    "lowballLine": "Sdobens4 paid $5 and took Burden home. The zero lost, as zeros do.",
    "lowballJab": "JSN bid nothing for Luther Burden III, which is also what the commissioner charges for rulings."
   },
@@ -146,7 +151,7 @@
    }
   ],
   "obituary": "kaelanzm, Week 12. Cause of death: a tight end shortage arranged by a competitor.",
-  "obituaryNotice": "kaelanzm reached the Final Five with Christian McCaffrey, Joe Burrow and $993 of spending behind him, and left it on a Monday night watching Tommy Tremble catch one pass for five yards. He came up 0.18 short. The answer, Tyler Warren, was on his own bench the whole time, but by the time he went shopping Sdobens4 owned the store. His review of the night, in full: \"Pain.\" By Wednesday morning kylereckert had bought two of his starters. The family requests that, in lieu of flowers, mourners leave one tight end on the waiver wire.",
+  "obituaryNotice": "kaelanzm reached the Final Five with Christian McCaffrey, Joe Burrow and $993 of spending, and was undone by the one position nobody in fantasy wants to think about. He had a perfectly good tight end, Tyler Warren, on his bench like a spare key under the mat, and went shopping anyway, only to find Sdobens4 had bought the store, the shelves and the parking lot. His roster was sold for parts before Wednesday breakfast, and he delivered his own one-word eulogy: \"Pain.\" In lieu of flowers, the family asks that you leave one tight end on the wire. Just one. Sam.",
   "condolences": [
    {
     "msg": "THANKS FOR YOUR HELP",
@@ -163,7 +168,7 @@
   ],
   "jabs": {
    "flop": "maruniak bought a $33 quarterback to sit a better one.",
-   "steal": "kaelanzm's free receiver scored 26.7. The free tight end scored 1.5.",
+   "steal": "Free Odunze: genius. Free Tremble: fatal.",
    "lowball": "JSN tried to win Burden with an empty envelope."
   }
  }
