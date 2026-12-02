@@ -41,3 +41,11 @@
 {"week":11,"kind":"heartbreak","ownerId":"994362778142011392","team":"JSN - Just Survive Now","player":"Brock Bowers","bid":32,"winningBid":33,"winner":"kaelanzm"}
 {"week":11,"kind":"top_score","ownerId":"994362778142011392","team":"JSN - Just Survive Now","points":186.5}
 {"week":11,"kind":"chopped","ownerId":"1396677940267216896","team":"PumpUpTheJam32","points":80.46}
+{"week":12,"kind":"big_spender","ownerId":"741512280193261568","team":"maruniak","player":"Josh Allen","pos":"QB","bid":33,"points":5.54}
+{"week":12,"kind":"flop","ownerId":"741512280193261568","team":"maruniak","player":"Josh Allen","pos":"QB","bid":33,"points":5.54}
+{"week":12,"kind":"steal","ownerId":"1138704096498597888","team":"kaelanzm","player":"Rome Odunze","pos":"WR","bid":0,"points":26.7}
+{"week":12,"kind":"lowball","ownerId":"1396537478361387008","team":"Sdobens4","player":"Josh Allen","pos":"QB","bid":4,"points":null}
+{"week":12,"kind":"overkill","ownerId":"741512280193261568","team":"maruniak","player":"Josh Allen","pos":"QB","bid":33,"points":5.54,"nextBid":4,"gap":29}
+{"week":12,"kind":"heartbreak","ownerId":"994362778142011392","team":"JSN - Just Survive Now","player":"Isaiah Likely","bid":11,"winningBid":20,"winner":"kylereckert"}
+{"week":12,"kind":"top_score","ownerId":"1397960075913486336","team":"kylereckert","points":191.12}
+{"week":12,"kind":"chopped","ownerId":"1138704096498597888","team":"kaelanzm","points":116.74}
