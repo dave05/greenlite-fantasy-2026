@@ -159,6 +159,9 @@ slot. Fill all of them:
 - `hero` `{src, alt, credit}` - optional centre header graphic, set by the owner.
   Keep it if present and write the headline so it fits the graphic.
 - `headline` `{kicker, head, sub}` - the marquee: the loudest overpay or crime.
+  The `sub` is a ROAST, not a recap: no minute-by-minute list of moves (that
+  belongs in a `features` timeline). Use an analogy, a twist, a callback - the
+  owner has rejected a lead that just "writes back what happened".
 - `offWire` `{source, headline, text}` - your real-news tie-in. `headline` is the
   actual headline you found; `text` is the roast connecting it to the manager.
 - `kickoff` `{nudge, miss}` - name tonight's TNF (in `gazette.json.tnf`) and nudge
