@@ -2,31 +2,71 @@
  "week": 12,
  "paper": {
   "headline": {
-   "kicker": "Special investigation - the tight end cartel",
-   "head": "SAM BOUGHT EVERY TIGHT END IN TOWN, AND KAELANZM STARVED BY 0.18",
-   "sub": "Sunday, 4:06 to 4:27pm. With kaelanzm's Brock Bowers reported unlikely for Sunday night, Sdobens4 released D.J. Moore, Patrick Mahomes and Derrick Henry to claim Chig Okonkwo, Michael Mayer, Darren Waller and Cade Otton. kaelanzm found Tommy Tremble at 7:45pm. Mayer scored a touchdown on Sunday night, 18.3, on Sam's bench. Tremble scored 1.5. Margin: 0.18. Tuesday morning Sam cut all three leftovers in the same minute and posted a GIF: \"THANKS FOR YOUR HELP.\""
+   "kicker": "Antitrust desk - the tight end cartel",
+   "head": "SAM HOARDED FIVE TIGHT ENDS TO STARVE ONE MAN. IT WORKED BY 0.18.",
+   "sub": "Sdobens4 hit Sunday's waiver wire like the last Costco before a hurricane and cleared the tight end aisle, Bowers' own understudy included. kaelanzm showed up at 7:45 and found one Tommy Tremble rolling around under a shelf. Tremble caught one pass. Mayer caught a touchdown from Sam's bench, where he was being held for no football reason whatsoever. The commissioner reviewed the tape and approved the merger, which is exactly how a man who \"owns this league\" would rule. Tuesday, body still warm, Sam released the hostages and sent flowers: a GIF reading \"THANKS FOR YOUR HELP.\""
   },
   "offWire": {
    "source": "Yahoo Sports",
    "headline": "Raiders' Brock Bowers officially out for pivotal Browns clash",
-   "text": "Bowers missed a second straight game, and the Raiders gave the job to Michael Mayer, who led them with 5 catches, 73 yards and a touchdown in a three-point win. The obvious Sunday-night pivot was Bowers' own backup. kaelanzm owned Bowers. Sdobens4 had owned the backup since 4:09pm, purely for depth."
+   "text": "Bowers sat again, and the Raiders handed his job to Michael Mayer: 5 catches, 73 yards, a touchdown. The one pickup every Bowers owner needed was Bowers' own backup. kaelanzm needed him. Sam had him, on a bench beside four other tight ends, like a man who buys every umbrella at the airport because he heard your flight lands in the rain."
   },
   "features": [
    {
     "label": "The paper trail",
-   "title": "Anatomy of a blockade",
+    "title": "Anatomy of a blockade",
     "style": "timeline",
     "items": [
-     { "tag": "Wed 12:25pm", "head": "A preview of Sam's judgment.", "text": "Sdobens4 adds Jonathan Taylor, then cuts him at 12:41 for T.J. Hockenson. maruniak signs Taylor two days later and gets 32.9. Sam to the chat: \"I will have nightmares about dropping JT.\"" },
-     { "tag": "Sun 4:06pm", "head": "The first claim.", "text": "D.J. Moore out, Chig Okonkwo in." },
-     { "tag": "4:09pm", "head": "The kill shot.", "text": "Okonkwo out, Michael Mayer in. Bowers' understudy now works for the one team that already starts Hockenson." },
-     { "tag": "4:12pm", "head": "Mahomes for Darren Waller.", "text": "A three-time Super Bowl MVP released for a Panthers tight end who would catch one ball on Monday." },
-     { "tag": "4:16pm", "head": "Henry for Okonkwo, again.", "text": "Derrick Henry, won for $2 four days earlier, is cut to re-sign the tight end Sam dumped seven minutes before." },
-     { "tag": "4:27pm", "head": "Five tight ends.", "text": "Okonkwo is released two minutes after his own kickoff, once he is useless to everyone, and Cade Otton replaces him. Roster count: Hockenson, LaPorta, Mayer, Waller, Otton." },
-     { "tag": "The chat", "head": "Reviews come in.", "text": "PumpUpTheJam32, chopped a week ago: \"Straight up cheating you gotta fix that ability next year commish.\" The commissioner, ruling from the bench: \"This is a fair and sound hustle.\" Then, to Pump: \"Leave the chat.\"" },
-     { "tag": "Sun 7:45pm", "head": "Rations.", "text": "kaelanzm cuts David Montgomery for Tommy Tremble, a Panthers tight end. It is what was left." },
-     { "tag": "Mon night", "head": "Verdict.", "text": "Tremble: one catch, five yards. kaelanzm, to the chat: \"Pain.\" Sdobens4 116.92, kaelanzm 116.74." },
-     { "tag": "Tue 9:11am", "head": "Cleanup.", "text": "Mayer, Otton and Waller released together. The GIF goes up. The tight end market reopens, with one fewer customer." }
+     {
+      "tag": "Wed 12:25pm",
+      "head": "A preview of Sam's judgment.",
+      "text": "Sdobens4 adds Jonathan Taylor, then cuts him at 12:41 for T.J. Hockenson. maruniak signs Taylor two days later and gets 32.9. Sam to the chat: \"I will have nightmares about dropping JT.\""
+     },
+     {
+      "tag": "Sun 4:06pm",
+      "head": "The first claim.",
+      "text": "D.J. Moore out, Chig Okonkwo in."
+     },
+     {
+      "tag": "4:09pm",
+      "head": "The kill shot.",
+      "text": "Okonkwo out, Michael Mayer in. Bowers' understudy now works for the one team that already starts Hockenson."
+     },
+     {
+      "tag": "4:12pm",
+      "head": "Mahomes for Darren Waller.",
+      "text": "A three-time Super Bowl MVP released for a Panthers tight end who would catch one ball on Monday."
+     },
+     {
+      "tag": "4:16pm",
+      "head": "Henry for Okonkwo, again.",
+      "text": "Derrick Henry, won for $2 four days earlier, is cut to re-sign the tight end Sam dumped seven minutes before."
+     },
+     {
+      "tag": "4:27pm",
+      "head": "Five tight ends.",
+      "text": "Okonkwo is released two minutes after his own kickoff, once he is useless to everyone, and Cade Otton replaces him. Roster count: Hockenson, LaPorta, Mayer, Waller, Otton."
+     },
+     {
+      "tag": "The chat",
+      "head": "Reviews come in.",
+      "text": "PumpUpTheJam32, chopped a week ago: \"Straight up cheating you gotta fix that ability next year commish.\" The commissioner, ruling from the bench: \"This is a fair and sound hustle.\" Then, to Pump: \"Leave the chat.\""
+     },
+     {
+      "tag": "Sun 7:45pm",
+      "head": "Rations.",
+      "text": "kaelanzm cuts David Montgomery for Tommy Tremble, a Panthers tight end. It is what was left."
+     },
+     {
+      "tag": "Mon night",
+      "head": "Verdict.",
+      "text": "Tremble: one catch, five yards. kaelanzm, to the chat: \"Pain.\" Sdobens4 116.92, kaelanzm 116.74."
+     },
+     {
+      "tag": "Tue 9:11am",
+      "head": "Cleanup.",
+      "text": "Mayer, Otton and Waller released together. The GIF goes up. The tight end market reopens, with one fewer customer."
+     }
     ]
    },
    {
@@ -34,10 +74,26 @@
     "title": "Report cards",
     "style": "cards",
     "items": [
-     { "tag": "Sdobens4 - 116.92, alive", "head": "Grade: Guilty, not chopped", "text": "Started Saquon Barkley (0.7) and Ja'Marr Chase (2.5), sat Drake London (16.8), and survived anyway because the guy below him had no tight end. \"I have been the bubble guy 3 times this year.\" This time he hired security for the bubble." },
-     { "tag": "kylereckert - 191.12, first", "head": "Grade: Untouchable", "text": "Gibbs 48.2, DeVonta Smith 43. This morning he spent $40 shopping the chopped roster: McCaffrey $25, Nico Collins $15. Sam's $22 on McCaffrey was next highest and cost Sam nothing. Sam can blockade a position for free; he cannot outbid Kyle with money." },
-     { "tag": "maruniak - 167.84, second", "head": "Grade: Rich in spite of himself", "text": "Jonathan Taylor (32.9), Sam's 16-minute castoff, and Chuba Hubbard (44) carried him. \"My team is dropping like files,\" he typed, with D'Andre Swift and C.J. Stroud combining for 53.74 in reserve." },
-     { "tag": "dawit21 - 135.54, third", "head": "Grade: Judge, jury, third place", "text": "The commissioner approved the cartel, ejected the only critic, and left Zay Flowers (22.0) and Chris Rodriguez Jr. (21.8) out of his own lineup. $28 of FAAB left, the least of the four. He runs the league; the league does not run up his score." }
+     {
+      "tag": "Sdobens4 - 116.92, alive",
+      "head": "Grade: Guilty, not chopped",
+      "text": "Started Saquon Barkley (0.7) and Ja'Marr Chase (2.5), sat Drake London (16.8), and survived anyway because the guy below him had no tight end. \"I have been the bubble guy 3 times this year.\" This time he hired security for the bubble."
+     },
+     {
+      "tag": "kylereckert - 191.12, first",
+      "head": "Grade: Untouchable",
+      "text": "Gibbs 48.2, DeVonta Smith 43. This morning he spent $40 shopping the chopped roster: McCaffrey $25, Nico Collins $15. Sam's $22 on McCaffrey was next highest and cost Sam nothing. Sam can blockade a position for free; he cannot outbid Kyle with money."
+     },
+     {
+      "tag": "maruniak - 167.84, second",
+      "head": "Grade: Rich in spite of himself",
+      "text": "Jonathan Taylor (32.9), Sam's 16-minute castoff, and Chuba Hubbard (44) carried him. \"My team is dropping like files,\" he typed, with D'Andre Swift and C.J. Stroud combining for 53.74 in reserve."
+     },
+     {
+      "tag": "dawit21 - 135.54, third",
+      "head": "Grade: Judge, jury, third place",
+      "text": "The commissioner approved the cartel, ejected the only critic, and left Zay Flowers (22.0) and Chris Rodriguez Jr. (21.8) out of his own lineup. $28 of FAAB left, the least of the four. He runs the league; the league does not run up his score."
+     }
     ]
    }
   ],
@@ -64,17 +120,46 @@
    "lowballJab": "JSN bid nothing for Luther Burden III, which is also what the commissioner charges for rulings."
   },
   "comic": [
-   { "who": "a", "mood": "talk", "label": "kaelanzm", "text": "Bowers is out. I'll just grab a tight end." },
-   { "who": "b", "mood": "smug", "label": "Sdobens4", "text": "Sure. Which one? They're all mine." },
-   { "who": "a", "mood": "yell", "label": "kaelanzm", "text": "You cut MAHOMES for Darren Waller?!" },
-   { "who": "b", "mood": "smug", "label": "Sdobens4", "text": "Need some tight end depth." }
+   {
+    "who": "a",
+    "mood": "talk",
+    "label": "kaelanzm",
+    "text": "Bowers is out. I'll just grab a tight end."
+   },
+   {
+    "who": "b",
+    "mood": "smug",
+    "label": "Sdobens4",
+    "text": "Sure. Which one? They're all mine."
+   },
+   {
+    "who": "a",
+    "mood": "yell",
+    "label": "kaelanzm",
+    "text": "You cut MAHOMES for Darren Waller?!"
+   },
+   {
+    "who": "b",
+    "mood": "smug",
+    "label": "Sdobens4",
+    "text": "Need some tight end depth."
+   }
   ],
   "obituary": "kaelanzm, Week 12. Cause of death: a tight end shortage arranged by a competitor.",
   "obituaryNotice": "kaelanzm reached the Final Five with Christian McCaffrey, Joe Burrow and $993 of spending behind him, and left it on a Monday night watching Tommy Tremble catch one pass for five yards. He came up 0.18 short. The answer, Tyler Warren, was on his own bench the whole time, but by the time he went shopping Sdobens4 owned the store. His review of the night, in full: \"Pain.\" By Wednesday morning kylereckert had bought two of his starters. The family requests that, in lieu of flowers, mourners leave one tight end on the waiver wire.",
   "condolences": [
-   { "msg": "THANKS FOR YOUR HELP", "from": "Sdobens4 (via GIF)" },
-   { "msg": "The commissioner has reviewed your death and finds it fair and sound.", "from": "dawit21" },
-   { "msg": "Get a TE", "from": "PumpUpTheJam32, from the afterlife" }
+   {
+    "msg": "THANKS FOR YOUR HELP",
+    "from": "Sdobens4 (via GIF)"
+   },
+   {
+    "msg": "The commissioner has reviewed your death and finds it fair and sound.",
+    "from": "dawit21"
+   },
+   {
+    "msg": "Get a TE",
+    "from": "PumpUpTheJam32, from the afterlife"
+   }
   ],
   "jabs": {
    "flop": "maruniak bought a $33 quarterback to sit a better one.",
