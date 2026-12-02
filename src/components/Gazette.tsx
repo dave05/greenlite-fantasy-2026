@@ -45,7 +45,54 @@ type CuratedCopy = {
   // Replace the canned obituary paragraph and condolences in the memorial card.
   obituaryNotice?: string;
   condolences?: { msg: string; from: string }[];
+  // Optional extra sections for a week that needs a different shape (a timeline
+  // of one scandal, a card per survivor). Printed after Off the Wire, in order.
+  features?: Feature[];
 };
+
+type Feature = {
+  label?: string;
+  title?: string;
+  style?: "timeline" | "cards";
+  items: { tag?: string; head?: string; text: string }[];
+};
+
+function FeatureSection({ f }: { f: Feature }) {
+  if (!f?.items?.length) return null;
+  return (
+    <section className="my-4 border-y-2 border-[#14110d] py-3">
+      {f.label && (
+        <p className="font-display text-[9px] uppercase tracking-[0.25em] text-[#8c1c13]">{f.label}</p>
+      )}
+      {f.title && <h3 className="font-serif text-2xl font-black leading-none">{f.title}</h3>}
+      {f.style === "cards" ? (
+        <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+          {f.items.map((it, i) => (
+            <div key={i} className="border-2 border-[#14110d] px-3 py-2">
+              {it.tag && (
+                <p className="font-display text-[9px] uppercase tracking-[0.2em] text-[#8c1c13]">{it.tag}</p>
+              )}
+              {it.head && <p className="font-display mt-0.5 text-[15px] font-bold uppercase leading-tight">{it.head}</p>}
+              <p className="mt-1 text-[13px] leading-snug">{it.text}</p>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <ol className="mt-3 space-y-2 border-l-2 border-[#8c1c13] pl-3 text-[13px] leading-snug">
+          {f.items.map((it, i) => (
+            <li key={i}>
+              {it.tag && (
+                <span className="font-display mr-2 text-[10px] uppercase tracking-[0.14em] text-[#8c1c13]">{it.tag}</span>
+              )}
+              {it.head && <b>{it.head} </b>}
+              {it.text}
+            </li>
+          ))}
+        </ol>
+      )}
+    </section>
+  );
+}
 
 type Payload = {
   connected: boolean;
@@ -759,6 +806,10 @@ export default function Gazette({
             </p>
           </div>
         ) : null}
+
+        {(cc?.features ?? []).map((f, i) => (
+          <FeatureSection key={i} f={f} />
+        ))}
 
         <section className="my-4 border-y-2 border-[#14110d] py-3">
           <div className="flex items-end justify-between gap-3">

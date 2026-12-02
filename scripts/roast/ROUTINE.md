@@ -180,6 +180,11 @@ slot. Fill all of them:
   for this chop (the canned ones are retired).
 - `jabs` `{flop, benched, lowball, steal, hoarder}` - legacy slots the checker
   also reads; fill the ones whose award exists so a canned repeat is not printed.
+- `features` - OPTIONAL extra sections (timeline or cards, see the README).
+  The format is not fixed: when one story dominates the week (a scandal, a
+  blockade, a chat war) LEAD with it, give it a feature, and still cover every
+  survivor. From the Final Four on, a card per survivor is a good default.
+  If the chat's biggest drama is missing from the headline, the paper failed.
 
 TWO FACTS YOU MUST NOT GET WRONG - the owner has corrected these before:
 

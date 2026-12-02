@@ -126,6 +126,7 @@ export function resolveCopy(d, override) {
     benchGem: o.benchGem ?? null,
     obituaryNotice: o.obituaryNotice ?? null,
     condolences: Array.isArray(o.condolences) ? o.condolences : null,
+    features: Array.isArray(o.features) ? o.features : null,
   };
 }
 
@@ -157,6 +158,12 @@ export function printedJokes(d, copy) {
   if (copy.obituaryNotice) rows.push({ slot: "obituaryNotice", target: targetOf(d, "obituary"), text: copy.obituaryNotice });
   (copy.condolences ?? []).forEach((c, i) => c?.msg && rows.push({ slot: `condolence.${i}`, target: null, text: c.msg }));
   if (copy.comic?.length) rows.push({ slot: "comic", target: null, text: copy.comic.map((c) => c.text).join(" ") });
+  (copy.features ?? []).forEach((f, i) =>
+    (f?.items ?? []).forEach((it, k) => {
+      const text = [it?.head, it?.text].filter(Boolean).join(" ");
+      if (text.trim()) rows.push({ slot: `feature.${i}.${k}`, target: null, text });
+    }),
+  );
   if (copy.roast && typeof copy.roast === "object") {
     for (const [slot, text] of Object.entries(copy.roast)) {
       if (typeof text === "string" && text.trim()) rows.push({ slot: `roast.${slot}`, target: null, text });

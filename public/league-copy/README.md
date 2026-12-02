@@ -26,3 +26,4 @@ never print. `hero` is the only truly optional one:
 - `obituaryNotice` string                    the memorial card's full paragraph (replaces the canned one)
 - `condolences` `[ { msg, from } ]`         2-3 condolence notes (replace the canned ones)
 - `jabs`       `{ flop, benched, lowball, steal, hoarder }`  legacy slots the no-repeat checker also reads
+- `features`   `[ { label, title, style:"timeline"|"cards", items:[ { tag, head, text } ] } ]`  optional extra sections printed after Off the Wire. Use them when the week needs a different shape (a minute-by-minute timeline of one scandal, a card per survivor). Every item is no-repeat checked like any other slot
